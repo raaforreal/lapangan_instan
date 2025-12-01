@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+/* Reset Dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* Font yang lebih umum dan rapi */
+  font-family: 'Roboto', sans-serif; 
+}
+
+/* Mengatur ukuran font dasar dan tinggi baris untuk kemudahan dibaca */
+html {
+  font-size: 15px; /* Sedikit lebih kecil dari default 16px */
+  line-height: 1.5;
+}
+body {
+  color: #333; /* Warna teks yang lebih halus */
+  background-color: #f9f9f9; /* Background aplikasi yang lebih terang */
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px; /* Padding sedikit lebih kecil */
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08); /* Shadow sedikit lebih kuat */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 70px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding: 8 12px;
+}
+
+.navbar-logo .logo-image {
+  height: 130px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+.login-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* Jarak icon dan teks lebih kecil */
+  background: none;
+  border: none;
+  padding: 8px 15px; /* Padding tombol lebih kecil */
+  border-radius: 0;
+  font-size: 0.95rem; /* Ukuran font tombol */
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.login-btn:hover {
+  background-color: transparent;
+  text-decoration: underline;
+  color: #000;
+}
+.login-icon {
+  width: 18px; /* Ukuran icon login lebih kecil */
+  height: 18px;
+}
+
+/* Hero Styles */
+.hero {
+  position: relative;
+  height: 70vh; /* Tinggi Hero Section dikurangi */
+  width: 100%;
+  background-image: url('/assets/background.webp');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.65); /* Sedikit lebih gelap agar teks lebih kontras */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content {
+  max-width: 700px; /* Lebar konten sedikit dikurangi */
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.hero-title {
+  font-size: 4rem; /* Ukuran judul "LAPIN" dikurangi */
+  font-weight: 700;
+  margin-bottom: 15px; /* Margin bawah dikurangi */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-family: 'Oswald', sans-serif; /* Tetap pakai Oswald jika diimport */
+}
+
+.hero-desc {
+  font-size: 1rem; /* Ukuran deskripsi dikurangi */
+  line-height: 1.6;
+  margin-bottom: 30px; /* Margin bawah dikurangi */
+  font-weight: 400;
+}
+
+.cta-button {
+  background-color: white;
+  color: #213A75;
+  padding: 12px 30px; /* Padding tombol dikurangi */
+  border: none;
+  border-radius: 6px; /* Radius sedikit lebih kecil */
+  font-size: 0.95rem; /* Ukuran font tombol dikurangi */
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Tambah shadow untuk efek pop */
+}
+
+.cta-button:hover {
+  transform: translateY(-2px); /* Efek hover sedikit naik */
+  background-color: #f0f0f0;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #2c3e50; /* Warna footer yang lebih gelap dan kontras */
+  color: white;
+  padding: 40px 30px 20px 30px; /* Padding dikurangi */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px; /* Lebar maksimal footer sedikit dikurangi */
+  margin: 0 auto;
+  gap: 25px; /* Jarak antar kolom dikurangi */
+  margin-bottom: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px; /* Lebar minimum kolom dikurangi */
+}
+
+.footer-heading {
+  font-size: 1rem; /* Ukuran heading footer dikurangi */
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.footer-divider {
+  width: 80px; /* Panjang garis dikurangi */
+  height: 2px;
+  background-color: #00bcd4; /* Warna garis yang lebih modern (biru muda) */
+  margin-bottom: 15px; /* Margin bawah dikurangi */
+}
+
+.footer-column p {
+  font-size: 0.9rem; /* Ukuran teks paragraf dikurangi */
+  line-height: 1.5;
+  color: #d0dbe2; /* Warna teks yang sedikit lebih terang dari background */
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 8px; /* Margin bawah list item dikurangi */
+}
+
+.footer-links a {
+  color: #d0dbe2;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00bcd4; /* Hover warna biru muda */
+}
+
+.copyright {
+  text-align: center;
+  font-size: 0.8rem; /* Ukuran copyright dikurangi */
+  color: #9ab4c7; /* Warna copyright yang lebih halus */
+  margin-top: 15px;
+  border-top: 1px solid #3d5a73; /* Warna border lebih gelap */
+  padding-top: 15px;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px; /* Font dasar lebih kecil lagi di mobile */
+  }
+  .navbar {
+    padding: 10px 20px;
+  }
+  .hero-title {
+    font-size: 2.5rem; /* Judul lebih kecil di mobile */
+  }
+  .hero-desc {
+    font-size: 0.9rem;
+  }
+  .cta-button {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: unset; /* Izinkan lebar fleksibel di mobile */
+  }
+  .footer-divider {
+    width: 60px; /* Garis lebih pendek di mobile */
+  }
+}
+
+/* Opsional: Import Google Font "Inter" dan "Oswald" */
+/* Anda bisa menambahkan ini di bagian atas file App.css atau di file index.html */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap'); */
